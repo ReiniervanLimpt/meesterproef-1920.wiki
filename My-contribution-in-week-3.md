@@ -3,7 +3,8 @@ At this stage i was very happy we were finally able to work on our own code base
 
 ### 02-06 Working on the goals page.
 I incorporated the wireframe i made earlier in our own codebase, and worked with the team to keep our styling consistent over all pages. I allso met up with Dalton and Ivo to show them what i made and have them review it.
-![ding](https://user-images.githubusercontent.com/36195440/86055567-43794500-ba5c-11ea-97ce-a342a65ae9ed.png)
+
+![ding ite](https://user-images.githubusercontent.com/36195440/86057310-40338880-ba5f-11ea-8305-565b971a4919.png)
 
 ####What came out of the review.
 * Dalton wanted to be able to see which goals the compliments in the right section were sorted on when one of them i clicked, at this point it was unclear that the right part of the page responds to what you click on in the main section
