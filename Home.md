@@ -45,7 +45,14 @@ c. Optimalize UX
 
 ## Our clients
 
-![dalton](https://user-images.githubusercontent.com/36195440/86045673-35bbc380-ba4c-11ea-9074-c4610d457859.jpg) Dalton Noland, entrepeneur
-![ivo](https://user-images.githubusercontent.com/36195440/86045676-37858700-ba4c-11ea-93f4-593b52f25c59.jpg) Ivo Jansen, co-woner Lyvup
+* Dalton Noland, entrepeneur
+* Ivo Jansen, co-woner Lyvup
+
+## my team
+* Stefan Gerrits
+* Monika Streljajeva
+* Michel Abdad
+* Max weijers
+* Reinier van Limpt
 
 
