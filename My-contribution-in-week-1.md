@@ -6,6 +6,9 @@ We met our clients on monday, prior to this meeting we had allready gotten acces
 
 In the first week weve worked on understanding the application, we set up user Journeys and Use Cases for excisting and new functionality which we would enhance or create in the application, these can be found [in the documentation of the exploration phase](https://reinier-van-limpt.gitbook.io/lyvup-complimenten-app/).
 
+***
+
+
 ### 26-05
 Me and Stefan volunteered to call with Dalton to explain what we would be doing in the week, we quickly realised that Dalton wanted to see us allmost every day and wished for us to maintain their working standards as well, this included using Jira for planning tasks and daily stand-up meeting (Along the lines of the [AGILE working method](https://linchpinseo.com/the-agile-method/#:~:text=The%20Agile%20Method%20and%20methodology,are%20commonly%20known%20as%20sprints.)
 
@@ -13,6 +16,9 @@ In this meeting i was still a bit confused as to what we would be doing in the c
 
 ### 27-05
 On wednesday morning we had a stand-up meeting, this meeting was supposed to take 15 minutes but seeing as we were in the earlier stages of the collaboration this took way longer (mostly thanks to Dalton) in this meeting Dalton asked of us to make a planning for the oncomming five weeks and also asked of us to categorize the tasks into five categories so he would know which person of the team he could look at if there were any questions. My "category" was going to be primarily UX and design based which i thought was fine at first but i was uncertain if this would cover what was expected of me from the minor rubric.
+
+***
+
 
 ## My view of the first week :weary:
 
