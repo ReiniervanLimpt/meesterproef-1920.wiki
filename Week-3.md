@@ -6,7 +6,7 @@ I incorporated the wireframe i made earlier in our own codebase, and worked with
 
 ![ding ite](https://user-images.githubusercontent.com/36195440/86057310-40338880-ba5f-11ea-8305-565b971a4919.png)
 
-####What came out of the review.
+#### What came out of the review.
 * Dalton wanted to be able to see which goals the compliments in the right section were sorted on when one of them i clicked, at this point it was unclear that the right part of the page responds to what you click on in the main section
 * Goals need an edit option and the "add goals" form needed to be implemented to see how it would look on the page. 
 * Ivo and Dalton wanted to see more icons, one for when a goal is set to "improve" or "apply" a skill.
