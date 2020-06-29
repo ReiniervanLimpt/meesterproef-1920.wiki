@@ -26,3 +26,5 @@ The first week was very confusing... i did not expect to be working in a team of
 
 I was very unhappy and concerned with the way things were going as i thought i would not be able to do as much data management or javascripting as i initially had hoped for, i knew that we had to raise the alarm as soon as possible so that our team and our clients would be on the same page again and we could get to working on the application.
 
+We were also asked to create issues on a planning board in Jira, this took a lot of time and did not fit into the way we were used to work or wanted to work at all, we needed Dalton and Ivo to trust us to create an application which suited their demands, week two would be all about convincing them we were able to deliver just that.
+
