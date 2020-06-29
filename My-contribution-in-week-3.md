@@ -40,9 +40,10 @@ I got the chance to show what changes i made to the goals page, i did not manage
 Dalton and Ivo were very pleased and asked if i would supervise making the app responsive for tablet use which i was going to work on in the fourth week (with Stefan).
 
 ### My design iteration for the design meeting:
-![iteratie](https://user-images.githubusercontent.com/36195440/86057245-1f6b3300-ba5f-11ea-8d7c-a0d3adbd2f70.png)
+![new-layout doelen in site](https://user-images.githubusercontent.com/36195440/86057646-d9fb3580-ba5f-11ea-9609-22b0471a018e.png)
 
-
+### My view of week 3 :smiley:
+This week felt like i was finally able to work on creating our own fully functional application, i was very pleased with the way our page started to look and the goals page was starting to look very polished and enriched with animations and very satisfying UX. I also decided i wanted to do some data management so that my page would be fully functional, in the upcomming week i would be focussing on making the responsive layout for all the pages in the application with a new navigation and layour we landed on during the meeting.
 
 
 
