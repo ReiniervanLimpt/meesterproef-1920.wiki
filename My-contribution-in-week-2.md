@@ -45,3 +45,10 @@ I was given responsibility over the goals page and discussing what would and wou
 
 ### 05-06 managing our clients expectations
 At the end of week two i grew weary of constantly having to speak with Dalton for a checkup, we had finally gotten the chance to work on some pages and showed Dalton and Ivo our designs and the design document, they were very happy with what we made and agreed to giving us some more breathing and we also decided we would no longer need to speak to eachother on a daily basis. On this day we set up our own code base and started working on our own version of the Lyvup Praise app.
+
+### My view of week 2 :smiley:
+The week started off very messy, we had no idea what we were going to be able to do and felt like we were being steered in the wrong direction, we decided that enough was enough and convinced our clients to let us create our own version of the app. I was very proud that i was able to convince Dalton and Ivo with my Hi-Fi wireframe of the goals page. I even got some compliments on the live version of their current application.
+
+![dalton compliment](https://user-images.githubusercontent.com/36195440/86054963-5fc8b200-ba5b-11ea-9631-a1873ee57151.png)
+![ivo compliment](https://user-images.githubusercontent.com/36195440/86054965-61927580-ba5b-11ea-8c1f-74aedbc06f66.png)
+
