@@ -1,3 +1,5 @@
+https://lyvup.herokuapp.com/
+
 # My meesterproef assignment: :thumbsup: The Praise app (Lyuvp)
 
 **The Lyvup Praise app helps teams to apply and develop skills they excell at, on the platform they can write compliments to their team members, take an assessment in which they can uncover their skills as well as set goals they wish to accomplish within their team.**
