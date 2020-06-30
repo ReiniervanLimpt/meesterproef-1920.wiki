@@ -1,4 +1,4 @@
-## Week two
+## Setting up our own code base  winning our clients trust
 I was still a bit concerned about how things were going and Daltons neverending micro managing, in the first week i had been spoken to Dalton and Ivo for close to 7 hours about the app and expectations, planning and their vision of the app. This week we would get to work on applying their corporate identity in the frontend of their application, at the beginning we had no clue what their codebase looked like as we had only been exploring the Praise app and what we could be improving in the comming weeks.
 
 ***
