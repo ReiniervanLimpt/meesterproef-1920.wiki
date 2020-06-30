@@ -1,11 +1,11 @@
 ## Web apps from scratch by rubric
 
-## Structure
-The main part of the functionality i wrote, including data management is done within the dataManager.js and dataChecker.js module which i provided with comments explaining the usage. There is no pollution in the globel scope as most of the variables are declared within the scope of the modules, there are a couple of global variables but these are needed for faking the database funtionality.
+## :page_with_curl: Structure :page_with_curl:
+The main part of the functionality i wrote, including data management is done within the dataManager.js and dataChecker.js module which i provided with comments explaining the usage. There is no pollution in the global scope as most of the variables are declared within the scope of the modules, there are a couple of global variables but these are needed for faking the database funtionality.
 
 ***
 
-## Fetching, manipulating and showing data
+## :page_with_curl: Fetching, manipulating and showing data :page_with_curl:
 Stefan wrote a module for fetching data which i used in an asynchronous function which fetches or manipulates data, this is the dataManager module.
 
 ```javascript
@@ -63,7 +63,7 @@ if (req != undefined && req.editId === undefined && req.deleteId === undefined) 
 
 ***
 
-## Handling states and routes
+## :page_with_curl: Handling states and routes :page_with_curl:
 
 We created a server so we could use express to handle routing, no micro library was needed
 
