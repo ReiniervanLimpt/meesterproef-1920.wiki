@@ -37,7 +37,9 @@ Koop told me it was very unclear that the compliments and the goals section resp
 After our design reviews we switched up the layout of our application with a new navigation style, an expandable menu on the left. Me and Stefan started working on making the website responsive, this was required because the website needed to be working properly on tablet as well as desktops and laptops.
 
 ### 05-06 Our next big design meeting with Ivo and Dalton
-I got the chance to show what changes i made to the goals page, i did not manage to get adding/editing goals working yet but that was going to be the next thing i was going to work on by faking database functionality so the page would be fully functional.
+I got the chance to show the changes i made to the goals page, i did not manage to get adding/editing goals working yet but that was going to be the next thing i was going to work on by faking database functionality so the page would be fully functional.
+
+To wrap up our collaboration with Lyvup we had split up the team to make sure everyone was focussed on their aspect of the application, Monika and Michel focussed on creating a landing page and an onboarding procedure for new users, Max worked on finishing up his concept of gamification in the app and Stefan and i focussed on making the entire application visually pleasing and consistent.
 
 Dalton and Ivo were very pleased and asked if i would supervise making the app responsive for tablet use which i was going to work on in the fourth week (with Stefan).
 
@@ -50,8 +52,6 @@ Dalton and Ivo were very pleased and asked if i would supervise making the app r
 
 ### My view of week 3 :smiley:
 This week felt like i was finally able to work on creating our own fully functional application, i was very pleased with the way our page started to look and the goals page was starting to look very polished and enriched with animations and very satisfying UX. I also decided i wanted to do some data management so that my page would be fully functional, in the upcomming week i would be focussing on making the responsive layout for all the pages in the application with a new navigation and layour we landed on during the meeting.
-
-To wrap up our collaboration with Lyvup we had split up the team to make sure everyone was focussed on their aspect of the application, Monika and Michel focussed on creating a landing page and an onboarding procedure for new users, Max worked on finishing up his concept of gamification in the app and Stefan and i focussed on making the entire application visually pleasing and consistent.
 
 
 
