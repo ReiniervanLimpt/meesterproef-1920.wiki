@@ -51,6 +51,8 @@ Dalton and Ivo were very pleased and asked if i would supervise making the app r
 ### My view of week 3 :smiley:
 This week felt like i was finally able to work on creating our own fully functional application, i was very pleased with the way our page started to look and the goals page was starting to look very polished and enriched with animations and very satisfying UX. I also decided i wanted to do some data management so that my page would be fully functional, in the upcomming week i would be focussing on making the responsive layout for all the pages in the application with a new navigation and layour we landed on during the meeting.
 
+To wrap up our collaboration with Lyvup we had split up the team to make sure everyone was focussed on their aspect of the application, Monika and Michel focussed on creating a landing page and an onboarding procedure for new users, Max worked on finishing up his concept of gamification in the app and Stefan and i focussed on making the entire application visually pleasing and consistent.
+
 
 
 
