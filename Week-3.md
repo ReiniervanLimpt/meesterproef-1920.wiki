@@ -32,8 +32,11 @@ Koop told me it was very unclear that the compliments and the goals section resp
 
 ***
 
+### 05-06 first steps to responsive layout
 
-### Our next big design meeting with Ivo and Dalton
+After our design reviews we switched up the layout of our application with a new navigation style, an expandable menu on the left. Me and Stefan started working on making the website responsive, this was required because the website needed to be working properly on tablet as well as desktops and laptops.
+
+### 05-06 Our next big design meeting with Ivo and Dalton
 I got the chance to show what changes i made to the goals page, i did not manage to get adding/editing goals working yet but that was going to be the next thing i was going to work on by faking database functionality so the page would be fully functional.
 
 Dalton and Ivo were very pleased and asked if i would supervise making the app responsive for tablet use which i was going to work on in the fourth week (with Stefan).
@@ -42,6 +45,7 @@ Dalton and Ivo were very pleased and asked if i would supervise making the app r
 ![new-layout doelen in site](https://user-images.githubusercontent.com/36195440/86057646-d9fb3580-ba5f-11ea-9609-22b0471a018e.png)
 ### interaction feedback
 ![goals feedback](https://user-images.githubusercontent.com/36195440/86111588-39406080-bac7-11ea-917b-7e27f7469a73.gif)
+
 
 
 ### My view of week 3 :smiley:
