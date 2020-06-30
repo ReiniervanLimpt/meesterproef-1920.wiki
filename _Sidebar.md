@@ -2,7 +2,7 @@
 
 [Design rationale](https://github.com/ReiniervanLimpt/meesterproef-1920/wiki/Design-Rationale)
 
-[Styling Document](https://reiniervanlimpt.github.io/Lyvup-styling)
+[Styling Document](https://github.com/ReiniervanLimpt/meesterproef-1920/wiki/Styling-document)
 
 Product biography :seedling:
 
