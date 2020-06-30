@@ -29,7 +29,7 @@ We quickly realised we were being steered in a wrong direction, we were losing a
 
 ### 28-06 design reviews
 I met with Koop on thursday for my design review, i asked him:
-How do we deliver stylistically consistent wireflows while working in a team of five?
+> _How do we deliver stylistically consistent wireflows while working in a team of five?_
 
 Koop showed me a coudple of examples of companies who set up their own styling document which were made with HTML and CSS, these included rules for styling. I chose to setup one of those documents myself with Monika so that we could use that file to setup the basic variables of our CSS files in our own codebase.
 
