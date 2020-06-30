@@ -1,16 +1,6 @@
 # My meesterproef assignment: :thumbsup: The Praise app (Lyuvp)
-![home](https://user-images.githubusercontent.com/36195440/86042875-20dd3100-ba48-11ea-949e-ffb017659f49.png)
-
-For my meesterproef assignment i chose to work with Lyvup on the Praise app.
-
-
-***
 
 **The Lyvup Praise app helps teams to apply and develop skills they excell at, on the platform they can write compliments to their team members, take an assessment in which they can uncover their skills as well as set goals they wish to accomplish within their team.**
-
-#### :thumbsup: Giving praise
-Team members can give praise to eachother or multiple users, praise can be given on their goals as well or regular compliments.
-![praise](https://user-images.githubusercontent.com/36195440/86042826-04d98f80-ba48-11ea-9b5f-28ca3f0a2d94.png)
 
 #### :triangular_flag_on_post: Setting goals
 Every user can also set goals, these can be tied to skills they wish to develop or apply while working with the team over a certain period of time.
