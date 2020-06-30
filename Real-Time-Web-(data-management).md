@@ -36,36 +36,34 @@ let userGoals = ''
 > In these variables data is stored on the server, the data thats fetched from the API is stored in userGoalsData which has the same data structure as the data received from the API but its split up into `setGoals []` and `completedGoals []`
 
 ```javascipt
-  if (persistedData == false && req == undefined) {
-    try {
-      const baseURL = 'https://lyvup.com/api/';
-      const query = `getUserGoals/2/?token=${process.env.TOKEN}&lang=dutch`;
-      const goalsURL = baseURL.concat(query);
+if (persistedData == false && req == undefined) {
+ try {
+   const baseURL = 'https://lyvup.com/api/';
+   const query = `getUserGoals/2/?token=${process.env.TOKEN}&lang=dutch`;
+   const goalsURL = baseURL.concat(query);
 
-      // Get user goals
-      userGoals = await Fetcher.get(goalsURL);
-      userGoals = userGoals.getUserGoals.data;
+   // Get user goals
+   userGoals = await Fetcher.get(goalsURL);
+   userGoals = userGoals.getUserGoals.data;
 
-      // Retrieves the description from an array within the object
-      userGoals.forEach(element => element.description = element.skills[0].description);
+   // Retrieves the description from an array within the object
+   userGoals.forEach(element => element.description = element.skills[0].description);
 
-      // Some data from the api did not translate to dutch
-      userGoals.map((curr) => {
-        console.log(curr.goal_type)
-        if (curr.goal_type === "Improve") {
-          curr.goal_type = "Ontwikkelen"
-        } else if (curr.goal_type === "Apply") {
-          curr.goal_type = "Toepassen"
-        } else {
-          curr.goal_type = "Toepassen / Ontwikkelen"
-        }
-      })
-      userGoals.forEach(element => userGoalsData.setGoals.push(element))
-
-      persistedData = true
-      return userGoalsData
-
-    }
+   // Some data from the api did not translate to dutch
+   userGoals.map((curr) => {
+     console.log(curr.goal_type)
+     if (curr.goal_type === "Improve") {
+       curr.goal_type = "Ontwikkelen"
+     } else if (curr.goal_type === "Apply") {
+       curr.goal_type = "Toepassen"
+     } else {
+       curr.goal_type = "Toepassen / Ontwikkelen"
+     }
+   })
+   userGoals.forEach(element => userGoalsData.setGoals.push(element))
+   persistedData = true
+   return userGoalsData
+ }
 ```
 
 > The first part of the module checks if there is data on the server, if that isnt the case it stores it on the server and sets persistedData to true, letting the module know there is data present the next time the page is requested.
