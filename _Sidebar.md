@@ -1,6 +1,6 @@
 [Debriefing](https://github.com/ReiniervanLimpt/meesterproef-1920/wiki/Debriefing)
 
-[Design rationale](https://github.com/StefanGerrits2/Lyvup-prototype/wiki/1.0-Design-rationale)
+[Design rationale](https://github.com/ReiniervanLimpt/meesterproef-1920/wiki/Design-Rationale)
 
 [Styling Document](https://reiniervanlimpt.github.io/Lyvup-styling)
 
