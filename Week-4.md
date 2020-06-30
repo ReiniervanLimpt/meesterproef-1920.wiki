@@ -55,5 +55,9 @@ Ivo and Dalton were very pleased with how the application was looking, i got tas
 I decided we would incorporate a simple toggle to "enable" admin functionality
 ![admin options](https://user-images.githubusercontent.com/36195440/86116354-90493400-bacd-11ea-9e9d-c3275c75d04d.gif)
 
-
-
+### My view of week 4
+Me and the team were extremely happy and surprised by what we were able to accomplish, all 5 of us really came together in the end and we managed to finish a very realistic product which looked like it was made by a professional studio (in my opinion). In the end i got to do everything i wanted:
+* Styling pages and focussing on the UX
+* Manage data and faka functionality
+* Create responsive layouts
+* and of course deliver a product which suits everyones wishes
