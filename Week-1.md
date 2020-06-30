@@ -1,4 +1,4 @@
-## Week one
+## Kickoff
 In the first week we heard we would be working as a team of 5, this came as a surprise because i was planning to work with Monika but this did not seem like a big problem to us.
 
 ### 18-05 Meeting our clients Dalton and Ivo :man::man:
