@@ -87,6 +87,6 @@ function toggleGoalForm() {
 ```
 
 ## Creating responsive layouts
-I created most of the breakpoints and was reponsible for making the style consistent across all pages.
+I created most of the breakpoints and was responsible for making the style consistent across all pages.
 
 ![doelen responsive](https://user-images.githubusercontent.com/36195440/86150187-58f27b80-bafd-11ea-865b-904697102968.gif)
