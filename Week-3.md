@@ -16,7 +16,7 @@ I incorporated the wireframe i made earlier in our own codebase, and worked with
 
 ### 03-06 Code reviews with Janno
 What i talked to Janno about:
-My team and i want to setup our own database so users can be created and we can manage and create data ourselves, at this point we have access to very specific API endpoints which kind of beats the purpose of sifting through the data yourself.
+> _My team and i want to setup our own database so users can be created and we can manage and create data ourselves, at this point we have access to very specific API endpoints which kind of beats the purpose of sifting through the data yourself._
 
 Janno explained that it could be a good idea to set up your own database (or fake it) but to try and keep the data you create and manage in the same structure as Lyvup currently does so that our functionality could be incorporated in the live version of the app more easily.
 
@@ -25,7 +25,7 @@ Janno explained that it could be a good idea to set up your own database (or fak
 
 ### 04-06 Design reviews with Koop
 My question:
-Would you mind looking at the page i designed? :wink:
+> _Would you mind looking at the page i designed?_ :wink:
 
 Koop told me it was very unclear that the compliments and the goals section responded to eachother, i needed to find a way to give the user more feedback so that they would understand that clicking on one of the goals influenced what is displayed on the right.
 [you can try it out for yourself in the final product](https://lyvup.herokuapp.com/goals)
