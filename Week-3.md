@@ -42,7 +42,7 @@ Dalton and Ivo were very pleased and asked if i would supervise making the app r
 ### My design iteration for the design meeting:
 ![new-layout doelen in site](https://user-images.githubusercontent.com/36195440/86057646-d9fb3580-ba5f-11ea-9609-22b0471a018e.png)
 ### interaction feedback
-![feedback](https://user-images.githubusercontent.com/36195440/86058534-5b9f9300-ba61-11ea-86bc-4f19a76f46c0.png)
+![goals feedback](https://user-images.githubusercontent.com/36195440/86111588-39406080-bac7-11ea-917b-7e27f7469a73.gif)
 
 
 ### My view of week 3 :smiley:
