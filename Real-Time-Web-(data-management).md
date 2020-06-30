@@ -36,7 +36,7 @@ let userGoals = ''
 > In these variables data is stored on the server, the data thats fetched from the API is stored in userGoalsData which has the same data structure as the data received from the API but its split up into `setGoals []` and `completedGoals []`
 
 ```javascipt
-if (persistedData == false && req == undefined) {
+{
  try {
    const baseURL = 'https://lyvup.com/api/';
    const query = `getUserGoals/2/?token=${process.env.TOKEN}&lang=dutch`;
