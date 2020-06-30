@@ -2,6 +2,8 @@
 
 Because we only use the API and did not connect a database i faked the database functionality on the goals page, this happens withing the dataManager module.
 
+🌟 The dataManager module allows users to modify data on the server, the data that is generated through the forms maintains the same structure as the data which is received from the api
+
 The data manager starts working when the goals page is requested.
 
 ```javascript
