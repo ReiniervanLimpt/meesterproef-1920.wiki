@@ -1,4 +1,3 @@
-## Week three
 At this stage i was very happy we were finally able to work on our own code base and were no longer constricted by endless meetings and planning, the styling rules were set, we all had our pages we could be working on and i was convinced i would be able to do some data management as well.
 
 ### 02-06 Working on the goals page.
