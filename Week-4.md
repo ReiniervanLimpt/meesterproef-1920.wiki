@@ -7,13 +7,18 @@ We had decided we wanted to go further with the new layout, i was tasked with ma
 
 ***
 
-### 02-06 Ironing out inconsistensies in styling
+### 09-06 Ironing out inconsistensies in styling
 I found out there were still a lot of small inconsistensies throughout our webpage, paddings using the wrong unit values, containers not having the right bos shadows and border radiuses etc. in order to deliver a good final product we felt like these had to be fixed and me and stefan agreed to working on the UI primarily, i had also been working on faking the database behind the goals page, Dalton asked me to create what editing and adding goals would look like.
 
 ## Adding a goal
 ![goals db](https://user-images.githubusercontent.com/36195440/86114336-ad303800-baca-11ea-90ea-aafc3c4de427.gif)
 
 ***
+
+### 10-06 Code review with Janno
+My question for the code review:
+
+
 ## Modifying a goal
 ![goals edit](https://user-images.githubusercontent.com/36195440/86114341-ae616500-baca-11ea-98ef-9a96c2240b86.gif)
 
